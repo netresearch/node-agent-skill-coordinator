@@ -17,7 +17,7 @@ jobs:
   # type-check/build layer, no GITLEAKS_LICENSE, so those are opted out.
   # Adoption adds CodeQL + node-audit + dependency-review the repo lacked.
   ci:
-    uses: netresearch/.github/.github/workflows/node-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/node-ci.yml@main
     permissions:
       actions: read
       contents: read
