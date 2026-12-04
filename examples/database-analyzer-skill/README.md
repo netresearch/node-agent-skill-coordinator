@@ -2,7 +2,7 @@
 
 Reference implementation of an AI agent skill package for the [Node Agent Skill Coordinator](../../).
 
-This is the npm sibling of the [`database-analyzer-skill` example in the Composer plugin](https://github.com/netresearch/composer-agent-skill-plugin/tree/main/examples/database-analyzer-skill). The `SKILL.md` file is identical between the two ecosystems — only the package manifest changes (`composer.json` → `package.json`).
+This is the npm sibling of the [`database-analyzer-skill` example in the Composer plugin](https://github.com/lufox-digital/composer-agent-skill-plugin/tree/main/examples/database-analyzer-skill). The `SKILL.md` file is identical between the two ecosystems — only the package manifest changes (`composer.json` → `package.json`).
 
 ## Package structure
 
