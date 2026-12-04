@@ -1,6 +1,6 @@
 # Node Agent Skill Coordinator
 
-A small Node package that discovers AI agent skills shipped inside installed npm packages and registers them in the project's `AGENTS.md`. Sibling of [`netresearch/composer-agent-skill-plugin`](https://github.com/netresearch/composer-agent-skill-plugin) — same skill format, same `AGENTS.md` block, just for the Node ecosystem.
+A small Node package that discovers AI agent skills shipped inside installed npm packages and registers them in the project's `AGENTS.md`. Sibling of [`netresearch/composer-agent-skill-plugin`](https://github.com/lufox-digital/composer-agent-skill-plugin) — same skill format, same `AGENTS.md` block, just for the Node ecosystem.
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D20-blue)](package.json)
@@ -121,7 +121,7 @@ The coordinator writes a `<skills_system>` block bracketed by `<!-- SKILLS_TABLE
 
 ## Hybrid PHP / JS projects
 
-If your project also uses [`netresearch/composer-agent-skill-plugin`](https://github.com/netresearch/composer-agent-skill-plugin), both tools maintain the same `<skills_system>` block in `AGENTS.md`. They overwrite each other on every run — last writer wins. For now, run them sequentially when you change skills on either side. Cross-ecosystem merging is a future enhancement.
+If your project also uses [`netresearch/composer-agent-skill-plugin`](https://github.com/lufox-digital/composer-agent-skill-plugin), both tools maintain the same `<skills_system>` block in `AGENTS.md`. They overwrite each other on every run — last writer wins. For now, run them sequentially when you change skills on either side. Cross-ecosystem merging is a future enhancement.
 
 ## Why a coordinator package and not `postinstall` per skill
 
@@ -133,4 +133,4 @@ This mirrors how `husky`, `simple-git-hooks`, and other npm install-time tools w
 
 ## License
 
-MIT — Copyright (c) 2026 Netresearch DTT GmbH. See [LICENSE](LICENSE).
+MIT — Copyright (c) 2026 Lufox Digital GmbH. See [LICENSE](LICENSE).
